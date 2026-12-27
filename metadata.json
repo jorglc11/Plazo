@@ -1,0 +1,6 @@
+{
+  "name": "Plazo",
+  "description": "Organiza tus entregas escolares sin internet con recordatorios locales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

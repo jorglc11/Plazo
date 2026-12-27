@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Plazo</string>
+
+    <!-- Encabezado y progreso -->
+    <string name="progreso_entregado">%1$d %% entregado</string>
+    <string name="progreso_offline_aviso">Sin conexión: cambios guardados en el equipo</string>
+
+    <!-- Pestañas -->
+    <string name="tab_pendientes">Pendientes</string>
+    <string name="tab_entregadas">Entregadas</string>
+
+    <!-- Botón principal inferior -->
+    <string name="btn_nueva_actividad">+ Nueva actividad</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+
+    <!-- Estado vacío -->
+    <string name="vacio_lista">No hay actividades en esta lista.</string>
+
+    <!-- Permiso de notificaciones -->
+    <string name="permiso_banner_titulo">Activa los recordatorios</string>
+    <string name="permiso_banner_mensaje">Te avisamos un día antes de cada entrega a las 9:00.</string>
+    <string name="permiso_banner_boton">Activar</string>
+    <string name="permiso_denegado_snackbar">Sin permiso de notificaciones. Puedes activarlo en los ajustes del teléfono.</string>
+
+    <!-- Prioridades -->
+    <string name="prioridad_etiqueta">Prioridad</string>
+    <string name="prioridad_alta">alta</string>
+    <string name="prioridad_media">media</string>
+    <string name="prioridad_baja">baja</string>
+
+    <!-- Líneas de tarjeta -->
+    <string name="card_materia_prioridad">%1$s · prioridad %2$s</string>
+    <string name="card_fecha_estado">%1$s · %2$s</string>
+    <string name="estado_entregada">Entregada</string>
+    <string name="dias_vencida">Vencida</string>
+    <string name="dias_hoy">Vence hoy</string>
+    <string name="dias_uno">Falta 1 día</string>
+    <string name="dias_varios">Faltan %1$d días</string>
+
+    <!-- Acciones de tarjeta -->
+    <string name="accion_entregada">Entregada</string>
+    <string name="accion_reabrir">Reabrir</string>
+    <string name="accion_borrar">Borrar</string>
+    <string name="cd_marcar_entregada">Marcar %1$s como entregada</string>
+    <string name="cd_reabrir">Reabrir %1$s</string>
+    <string name="cd_borrar">Borrar %1$s</string>
+    <string name="cd_selector_fecha">Seleccionar fecha de entrega</string>
+
+    <!-- Confirmación de borrado -->
+    <string name="dialogo_borrar_titulo">¿Borrar actividad?</string>
+    <string name="dialogo_borrar_mensaje">Se eliminará "%1$s" de forma permanente y se cancelará su recordatorio.</string>
+    <string name="dialogo_borrar_confirmar">Borrar</string>
+
+    <!-- Modal de nueva actividad -->
+    <string name="form_titulo_pantalla">Nueva actividad</string>
+    <string name="form_campo_titulo">Título</string>
+    <string name="form_campo_materia">Materia</string>
+    <string name="form_campo_fecha">Fecha de entrega</string>
+    <string name="form_placeholder_fecha">aaaa-mm-dd</string>
+    <string name="date_picker_titulo">Selecciona la fecha de entrega</string>
+    <string name="date_picker_confirmar">Aceptar</string>
+
+    <!-- Mensajes de validación -->
+    <string name="error_titulo_obligatorio">Escribe el título de la actividad.</string>
+    <string name="error_materia_obligatoria">Escribe la materia.</string>
+    <string name="error_fecha_obligatoria">Selecciona la fecha de entrega.</string>
+
+    <!-- Mensajes de retroalimentación (Snackbar) -->
+    <string name="msg_actividad_guardada">Actividad guardada</string>
+    <string name="msg_actividad_entregada">Marcada como entregada</string>
+    <string name="msg_actividad_reabierta">Actividad reabierta</string>
+    <string name="msg_actividad_borrada">Actividad eliminada</string>
+    <string name="msg_error_base_datos">No se pudo guardar el cambio. Intenta de nuevo.</string>
+
+    <!-- Notificaciones locales -->
+    <string name="notif_canal_nombre">Recordatorios de entregas</string>
+    <string name="notif_canal_descripcion">Avisos un día antes de la fecha de entrega a las 9:00</string>
+    <string name="notif_titulo">Mañana vence: %1$s</string>
+    <string name="notif_cuerpo">Materia: %1$s · Prioridad %2$s</string>
+</resources>
